@@ -6,13 +6,18 @@ An Editor for All Heroes of Kam Yung's Stories
   Created by Upwinded.L.
   ©2011 Upwinded.L. Some rights reserved.
 
-不需要任何插件即可编译，建议使用Delphi 10.4或之后的版本。
+## 开发方向
 
-工程内提供的预编译版是64位版本。需注意网上下载的Delphi有可能不提供64位工具包。
+后续开发以 `QtCode` 中的 C++/Qt 版本为主，新增功能、问题修复和发布验证优先在该版本进行。
+`Code` 中的 Delphi 源码保留为历史实现与功能、文件格式参考，不作为主要开发分支；除非明确要求，不同步新增功能。
+
+Delphi 历史版本建议使用 Delphi 10.4 或之后的版本编译，无需额外插件；历史预编译版为 64 位，需要对应的 Delphi 64 位工具包。
 
 ## Qt 版本验证
 
 Qt 工程位于 `QtCode`，当前 Windows 配置为 Qt 6.3.2、MSVC x64。
+战斗地图编辑器的地图绘制、贴图切换和鼠标编辑均以 Qt 控件实际显示和输入为准；
+若窗口只显示黑色，应先检查 INI 中的 `Gamepath`、`WarMAPDefIDX/GRP` 与 `WarMapIDX/GRP` 是否指向同一套资源。
 运行 `QtCode/release/UPEdit.exe` 时可以传入 INI 的绝对路径。
 
 无损回归测试入口：
